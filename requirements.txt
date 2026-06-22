@@ -1,0 +1,9 @@
+fastapi[standard]>=0.138.0
+uvicorn[standard]>=0.34.0
+pydantic[email]>=2.13.0
+pydantic-settings>=2.7.0
+sqlalchemy>=2.0.51
+openai>=2.43.0
+python-dotenv>=1.1.0
+httpx>=0.28.0
+pytest>=8.0.0
